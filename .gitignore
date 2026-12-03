@@ -1,0 +1,9 @@
+/__pycache__/
+
+
+*.jpg
+*.png
+*.exe
+news_config.json
+weather_config.json
+
